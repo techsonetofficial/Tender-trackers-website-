@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tender Trackers — GeM Tender Tracker & Aveno PDF Editor</title>
+  <meta name="description" content="Tender Trackers builds smart software for Indian businesses: a GeM tender tracking platform and Aveno PDF Editor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/jpeg" href="assets/tender-trackers-logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/tender-trackers-logo.jpg" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <img class="loader__logo" src="assets/tender-trackers-logo.jpg" alt="" width="120" height="120" />
+      <div class="loader__brand">Tender<span>Trackers</span></div>
+      <div class="loader__count"><span id="loaderNum">0</span>%</div>
+    </div>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+  </div>
+
+  <!-- Cursor + scroll progress -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="progress" id="progress"></div>
+
+  <!-- ============ TOP HEADER ============ -->
+  <header class="header" id="header">
+    <div class="wrap header__inner">
+      <a href="#top" class="logo" data-scroll aria-label="Tender Trackers home">
+        <img class="logo__img" src="assets/tender-trackers-logo.jpg" alt="Tender Trackers logo" width="44" height="44" />
+        <span class="logo__text">Tender<b>Trackers</b></span>
+      </a>
+      <div class="header__right">
+        <span class="header__status"><i class="live"></i> Live GeM tracking</span>
+        <a href="#contact" data-scroll class="btn btn--gold btn--sm magnetic"><span>Book a Demo</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ FLOATING PILL NAV ============ -->
+  <nav class="pill-nav" id="pillNav" aria-label="Main">
+    <a href="#top" data-scroll class="pill-nav__logo" aria-label="Top"><img src="assets/tender-trackers-logo.jpg" alt="" width="40" height="40" /></a>
+    <div class="pill-nav__links">
+      <a href="#products" data-scroll>Products</a>
+      <a href="#tender-tracker" data-scroll>Tender Tracker</a>
+      <a href="#aveno" data-scroll>Aveno PDF</a>
+      <a href="#why" data-scroll>Why us</a>
+      <a href="#faq" data-scroll>FAQ</a>
+    </div>
+    <button class="pill-nav__menu" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button>
+    <a href="#contact" data-scroll class="pill-nav__cta">Enquire <i data-lucide="arrow-up-right"></i></a>
+  </nav>
+
+  <div class="menu" id="menu">
+    <a href="#products" data-scroll>Products</a>
+    <a href="#tender-tracker" data-scroll>Tender Tracker</a>
+    <a href="#aveno" data-scroll>Aveno PDF</a>
+    <a href="#why" data-scroll>Why us</a>
+    <a href="#faq" data-scroll>FAQ</a>
+    <a href="#contact" data-scroll>Contact</a>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__glow" id="heroGlow"></div>
+      <div class="hero__grid"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+
+      <div class="wrap hero__content">
+        <span class="tag tag--dark hero__tag"><i class="live"></i> Made in India · Built for growing businesses</span>
+        <h1 class="hero__title split-chars">
+          <span class="line">Find tenders first.</span>
+          <span class="line">Finish paperwork <em>faster.</em></span>
+        </h1>
+        <p class="hero__sub">Tender Trackers builds focused software for Indian businesses — a smart <b>GeM tender tracking platform</b> and <b>Aveno PDF Editor</b>, the all-in-one PDF tool.</p>
+        <div class="hero__ctas">
+          <a href="#products" data-scroll class="btn btn--gold btn--lg magnetic"><span>Explore products</span> <i data-lucide="arrow-down-right"></i></a>
+          <a href="#contact" data-scroll class="btn btn--glass btn--lg magnetic"><span>Talk to sales</span></a>
+        </div>
+      </div>
+
+      <!-- Hero app mock (scroll tilts to flat) -->
+      <div class="wrap hero__stage">
+        <div class="app" id="heroApp">
+          <div class="app__bar">
+            <i></i><i></i><i></i>
+            <span class="app__url">app.tendertrackers.in/dashboard</span>
+          </div>
+          <div class="app__body">
+            <aside class="app__side">
+              <div class="app__brand"><span class="logo__mark sm"><i data-lucide="radar"></i></span> Tracker</div>
+              <a class="active"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+              <a><i data-lucide="bell-ring"></i> Alerts</a>
+              <a><i data-lucide="file-search"></i> Tenders</a>
+              <a><i data-lucide="bar-chart-3"></i> Analytics</a>
+              <a><i data-lucide="users"></i> Team</a>
+            </aside>
+            <div class="app__main">
+              <div class="app__head">
+                <div>
+                  <small>Good morning 👋</small>
+                  <h4>Today's matching tenders</h4>
+                </div>
+                <span class="chip chip--green">+18 new today</span>
+              </div>
+              <div class="app__stats">
+                <div class="stat"><small>Matched</small><b class="count" data-to="128">0</b></div>
+                <div class="stat"><small>Closing this week</small><b class="count" data-to="24">0</b></div>
+                <div class="stat"><small>Total value</small><b>₹<span class="count" data-to="46">0</span> Cr</b></div>
+                <div class="stat stat--chart">
+                  <small>Weekly trend</small>
+                  <svg viewBox="0 0 120 40" preserveAspectRatio="none"><path class="spark" d="M0 32 L15 28 L30 30 L45 20 L60 24 L75 14 L90 16 L105 6 L120 9" /></svg>
+                </div>
+              </div>
+              <div class="app__rows">
+                <div class="row"><span class="row__ic b"><i data-lucide="monitor"></i></span><div><b>Supply of Desktop Computers</b><small>Ministry of Education · Delhi</small></div><span class="chip chip--amber">2 days left</span></div>
+                <div class="row"><span class="row__ic g"><i data-lucide="armchair"></i></span><div><b>Office Furniture – Bulk Order</b><small>Indian Railways · Mumbai</small></div><span class="chip chip--blue">5 days left</span></div>
+                <div class="row"><span class="row__ic p"><i data-lucide="shield-check"></i></span><div><b>Security Manpower Services</b><small>State PSU · Lucknow</small></div><span class="chip chip--red">Closing today</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-card--a">
+            <span class="fc__ic o"><i data-lucide="bell"></i></span>
+            <div><b>New tender alert</b><small>"LED Lights" matched your keywords</small></div>
+          </div>
+          <div class="float-card float-card--b">
+            <img class="fc__ic" src="assets/aveno-mark.svg" alt="Aveno PDF Editor" width="36" height="36" />
+            <div><b>Bid_Document.pdf</b><small>Signed &amp; compressed with Aveno</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee" aria-label="GeM categories we track">
+      <div class="marquee__track" id="marquee1">
+        <div class="marquee__group">
+          <span>IT Hardware</span><i>✦</i><span>Office Furniture</span><i>✦</i><span>Manpower Services</span><i>✦</i><span>Medical Equipment</span><i>✦</i><span>Electricals &amp; LED</span><i>✦</i><span>Stationery</span><i>✦</i><span>Vehicles on Hire</span><i>✦</i><span>Security Services</span><i>✦</i><span>Construction</span><i>✦</i>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>IT Hardware</span><i>✦</i><span>Office Furniture</span><i>✦</i><span>Manpower Services</span><i>✦</i><span>Medical Equipment</span><i>✦</i><span>Electricals &amp; LED</span><i>✦</i><span>Stationery</span><i>✦</i><span>Vehicles on Hire</span><i>✦</i><span>Security Services</span><i>✦</i><span>Construction</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATEMENT (scroll word fill) ============ -->
+    <section class="statement">
+      <div class="wrap">
+        <span class="tag">Who we are</span>
+        <p class="statement__text" id="statement">We build simple, powerful software that helps Indian businesses <em>discover government opportunities</em> the moment they go live — and <em>finish their paperwork</em> in minutes, not hours.</p>
+        <div class="statement__stats">
+          <div><b>24×7</b><span>Real-time tender alerts</span></div>
+          <div><b>Daily</b><span>GeM bid updates</span></div>
+          <div><b>20+</b><span>PDF tools in one app</span></div>
+          <div><b>100%</b><span>Made in India</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS (stacking cards) ============ -->
+    <section class="products" id="products">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="tag">Our products</span>
+          <h2 class="split-words">Two products.<br/>Thousands of hours saved.</h2>
+        </div>
+
+        <div class="stack">
+          <article class="pcard pcard--tt">
+            <div class="pcard__copy">
+              <div class="pcard__top">
+                <span class="pcard__icon"><i data-lucide="radar"></i></span>
+                <span class="tag tag--light">Best seller</span>
+              </div>
+              <h3>Tender Tracker</h3>
+              <p class="pcard__sub">Smart tracking platform for GeM tenders</p>
+              <p>Get the right GeM tenders delivered the moment they're published. Filter by category, location and value, track deadlines and never miss a bid again.</p>
+              <ul class="ticks">
+                <li><i data-lucide="check"></i> Keyword &amp; category based alerts</li>
+                <li><i data-lucide="check"></i> Email, WhatsApp &amp; in-app notifications</li>
+                <li><i data-lucide="check"></i> Deadline reminders &amp; bid tracking</li>
+                <li><i data-lucide="check"></i> Past results &amp; competitor insights</li>
+              </ul>
+              <a href="#tender-tracker" data-scroll class="btn btn--white magnetic"><span>See how it works</span> <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="pcard__art">
+              <div class="radar">
+                <span class="radar__ring"></span><span class="radar__ring"></span><span class="radar__ring"></span>
+                <span class="radar__sweep"></span>
+                <span class="radar__blip" style="--x:30%;--y:35%"></span>
+                <span class="radar__blip" style="--x:68%;--y:28%"></span>
+                <span class="radar__blip" style="--x:58%;--y:70%"></span>
+                <span class="radar__blip" style="--x:22%;--y:66%"></span>
+                <span class="radar__core"><i data-lucide="radar"></i></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pcard pcard--av">
+            <div class="pcard__copy">
+              <div class="pcard__top">
+                <img class="pcard__icon pcard__icon--img" src="assets/aveno-mark.svg" alt="Aveno PDF Editor logo" width="58" height="58" />
+                <span class="tag tag--light">Most downloaded</span>
+              </div>
+              <h3>Aveno PDF Editor</h3>
+              <p class="pcard__sub">All-in-one PDF editor for everyone</p>
+              <p>Edit, convert, sign, merge and compress PDFs in seconds. A fast, simple and affordable PDF editor for offices, students and professionals.</p>
+              <ul class="ticks">
+                <li><i data-lucide="check"></i> Edit text &amp; images directly in PDF</li>
+                <li><i data-lucide="check"></i> Convert PDF ⇄ Word, Excel, Image</li>
+                <li><i data-lucide="check"></i> E-sign, fill forms &amp; annotate</li>
+                <li><i data-lucide="check"></i> Merge, split, compress &amp; OCR</li>
+              </ul>
+              <a href="#aveno" data-scroll class="btn btn--white magnetic"><span>Explore Aveno</span> <i data-lucide="arrow-right"></i></a>
+            </div>
+            <div class="pcard__art">
+              <div class="docs">
+                <div class="doc doc--3"></div>
+                <div class="doc doc--2"></div>
+                <div class="doc doc--1">
+                  <div class="doc__badge">PDF</div>
+                  <i class="l"></i><i class="l"></i><i class="l hl"></i><i class="l s"></i>
+                  <div class="doc__sign">Signed ✓</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENDER TRACKER PINNED STORY ============ -->
+    <section class="story" id="tender-tracker">
+      <div class="story__pin" id="storyPin">
+        <div class="wrap">
+          <div class="timeline" id="timeline">
+            <div class="timeline__line"><i id="timelineFill"></i></div>
+            <div class="timeline__step is-active"><small>Step 1</small><b>Set alerts</b></div>
+            <div class="timeline__step"><small>Step 2</small><b>Get matched</b></div>
+            <div class="timeline__step"><small>Step 3</small><b>Track deadlines</b></div>
+            <div class="timeline__step"><small>Step 4</small><b>Bid &amp; win</b></div>
+          </div>
+
+          <div class="story__heads">
+            <div class="story__head is-active"><h2>Tell us what you sell.</h2><p>Set keywords, categories, states and budget once.</p></div>
+            <div class="story__head"><h2>We find the right tenders.</h2><p>GeM is scanned daily — only relevant bids reach you.</p></div>
+            <div class="story__head"><h2>Never miss a deadline.</h2><p>Smart reminders before every bid closes.</p></div>
+            <div class="story__head"><h2>Bid smarter. Win more.</h2><p>Past results, L1 prices and competitor insights.</p></div>
+          </div>
+
+          <div class="story__frame">
+            <!-- Panel 1 -->
+            <div data-title="1 · Set your alerts" class="panel is-active">
+              <div class="panel__grid p1">
+                <div class="card"><small>Keywords</small>
+                  <div class="tags"><span>laptop</span><span>printer</span><span>CCTV</span><span>LED lights</span><span class="add">+ add</span></div>
+                </div>
+                <div class="card"><small>States</small>
+                  <div class="tags"><span>Uttar Pradesh</span><span>Delhi</span><span>Bihar</span><span>Maharashtra</span></div>
+                </div>
+                <div class="card"><small>Estimated value</small>
+                  <div class="range"><div class="range__fill"></div></div>
+                  <div class="range__lbl"><b>₹5 L</b><b>₹2 Cr</b></div>
+                </div>
+                <div class="card"><small>Notify me on</small>
+                  <div class="toggles">
+                    <label><span class="sw on"></span> Email</label>
+                    <label><span class="sw on"></span> WhatsApp</label>
+                    <label><span class="sw"></span> SMS</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Panel 2 -->
+            <div data-title="2 · Get matched tenders" class="panel">
+              <div class="panel__list">
+                <div class="row"><span class="row__ic b"><i data-lucide="monitor"></i></span><div><b>Supply of Desktop Computers</b><small>Ministry of Education · Delhi · ₹48 L</small></div><span class="chip chip--green">98% match</span></div>
+                <div class="row"><span class="row__ic g"><i data-lucide="lightbulb"></i></span><div><b>LED Street Lights – 2,000 units</b><small>Municipal Corporation · Patna · ₹1.2 Cr</small></div><span class="chip chip--green">95% match</span></div>
+                <div class="row"><span class="row__ic p"><i data-lucide="printer"></i></span><div><b>Multifunction Printers</b><small>District Court · Lucknow · ₹18 L</small></div><span class="chip chip--blue">91% match</span></div>
+                <div class="row"><span class="row__ic o"><i data-lucide="cctv"></i></span><div><b>CCTV Surveillance System</b><small>State PSU · Pune · ₹64 L</small></div><span class="chip chip--blue">88% match</span></div>
+              </div>
+            </div>
+            <!-- Panel 3 -->
+            <div data-title="3 · Track deadlines" class="panel">
+              <div class="panel__grid p3">
+                <div class="card dl"><small>Closing today</small><b>Security Manpower Services</b><div class="bar"><i style="--w:96%" class="red"></i></div><span class="chip chip--red">4 hrs left</span></div>
+                <div class="card dl"><small>Closing in 2 days</small><b>Supply of Desktop Computers</b><div class="bar"><i style="--w:75%" class="amber"></i></div><span class="chip chip--amber">Reminder set</span></div>
+                <div class="card dl"><small>Closing in 5 days</small><b>Office Furniture – Bulk</b><div class="bar"><i style="--w:45%"></i></div><span class="chip chip--blue">Assigned to Rahul</span></div>
+                <div class="card notify"><span class="fc__ic o"><i data-lucide="message-circle"></i></span><div><b>WhatsApp reminder sent</b><small>"Desktop Computers" closes in 48 hours</small></div></div>
+              </div>
+            </div>
+            <!-- Panel 4 -->
+            <div data-title="4 · Bid smarter &amp; win" class="panel">
+              <div class="panel__grid p4">
+                <div class="card chart"><small>Past L1 prices — Desktop Computers</small>
+                  <div class="bars"><span style="--h:45%"></span><span style="--h:62%"></span><span style="--h:38%"></span><span style="--h:80%"></span><span style="--h:56%"></span><span style="--h:92%" class="hi"></span><span style="--h:70%"></span></div>
+                </div>
+                <div class="card"><small>Top competitors</small>
+                  <ol class="comp"><li><span>Vendor A</span><b>12 wins</b></li><li><span>Vendor B</span><b>9 wins</b></li><li><span>Vendor C</span><b>6 wins</b></li></ol>
+                </div>
+                <div class="card win"><span class="win__ic"><i data-lucide="trophy"></i></span><b>Bid submitted</b><small>All documents ready · on time</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVENO HORIZONTAL ============ -->
+    <section class="aveno" id="aveno">
+      <div class="aveno__pin" id="avenoPin">
+        <div class="aveno__intro">
+          <div class="av-lockup">
+            <img src="assets/aveno-mark.svg" alt="" width="52" height="52" />
+            <div><b>Aveno</b><small>PDF Editor</small></div>
+          </div>
+          <h2 class="split-words">Your PDFs,<br/><em>fully under control.</em></h2>
+          <p>Whether it's a tender document, invoice or contract — edit it, sign it and send it in minutes.</p>
+          <a href="#contact" data-scroll class="btn btn--gold magnetic"><span>Get Aveno PDF</span> <i data-lucide="download"></i></a>
+          <div class="aveno__hint"><i data-lucide="mouse"></i> Scroll to explore tools</div>
+        </div>
+        <div class="aveno__track" id="avenoTrack">
+          <div class="tool"><span class="tool__ic"><i data-lucide="pen-line"></i></span><h4>Edit PDF</h4><p>Change text, images and links directly inside any PDF.</p><span class="tool__n">01</span></div>
+          <div class="tool"><span class="tool__ic"><i data-lucide="repeat"></i></span><h4>Convert</h4><p>PDF to Word, Excel, PowerPoint, JPG — and back again.</p><span class="tool__n">02</span></div>
+          <div class="tool"><span class="tool__ic"><i data-lucide="signature"></i></span><h4>E-Sign</h4><p>Sign documents and request signatures in seconds.</p><span class="tool__n">03</span></div>
+          <div class="tool"><span class="tool__ic"><i data-lucide="combine"></i></span><h4>Merge &amp; Split</h4><p>Combine bid documents or pull out exactly the pages you need.</p><span class="tool__n">04</span></div>
+          <div class="tool"><span class="tool__ic"><i data-lucide="file-archive"></i></span><h4>Compress</h4><p>Shrink file size to meet GeM upload limits — without losing quality.</p><span class="tool__n">05</span></div>
+          <div class="tool"><span class="tool__ic"><i data-lucide="scan-text"></i></span><h4>OCR</h4><p>Turn scanned papers into searchable, editable text.</p><span class="tool__n">06</span></div>
+          <div class="tool"><span class="tool__ic"><i data-lucide="lock"></i></span><h4>Protect</h4><p>Password-protect and lock sensitive documents.</p><span class="tool__n">07</span></div>
+          <div class="tool"><span class="tool__ic"><i data-lucide="clipboard-pen"></i></span><h4>Fill Forms</h4><p>Fill, save and share PDF forms the easy way.</p><span class="tool__n">08</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY (bento) ============ -->
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="tag">Why Tender Trackers</span>
+          <h2 class="split-words">Software that just works — for you.</h2>
+        </div>
+        <div class="bento">
+          <div class="bx bx--big tilt">
+            <span class="bx__ic"><i data-lucide="zap"></i></span>
+            <h3>Fast &amp; simple</h3>
+            <p>Clean interfaces anyone in your team can use from day one — no training needed.</p>
+            <div class="bx__meter"><span>Setup time</span><b><span class="count" data-to="5">0</span> min</b></div>
+          </div>
+          <div class="bx tilt">
+            <span class="bx__ic"><i data-lucide="shield-check"></i></span>
+            <h3>Secure by design</h3>
+            <p>Your data and documents stay private and protected.</p>
+          </div>
+          <div class="bx bx--gold tilt">
+            <span class="bx__ic"><i data-lucide="indian-rupee"></i></span>
+            <h3>Affordable plans</h3>
+            <p>Pricing made for Indian businesses — from solo sellers to large teams.</p>
+          </div>
+          <div class="bx bx--dark tilt">
+            <span class="bx__ic"><i data-lucide="headset"></i></span>
+            <h3>Real human support</h3>
+            <p>Friendly help in Hindi &amp; English whenever you need it.</p>
+          </div>
+          <div class="bx bx--wide tilt">
+            <h3>Built for businesses that move fast</h3>
+            <div class="aud">
+              <span><i data-lucide="factory"></i> MSMEs</span>
+              <span><i data-lucide="truck"></i> Suppliers &amp; Traders</span>
+              <span><i data-lucide="hard-hat"></i> Contractors</span>
+              <span><i data-lucide="calculator"></i> CA Firms</span>
+              <span><i data-lucide="rocket"></i> Startups</span>
+              <span><i data-lucide="building-2"></i> Corporates</span>
+              <span><i data-lucide="graduation-cap"></i> Students</span>
+              <span><i data-lucide="scale"></i> Legal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq__wrap">
+        <div class="sec-head sec-head--left">
+          <span class="tag">FAQ</span>
+          <h2 class="split-words">Questions? We've got answers.</h2>
+          <p>Can't find what you're looking for? <a href="#contact" data-scroll>Contact our team →</a></p>
+        </div>
+        <div class="faq__list">
+          <div class="qa is-open">
+            <button class="qa__q">What is the Tender Tracker platform? <span class="qa__plus"></span></button>
+            <div class="qa__a"><p>It's an online platform that tracks tenders published on GeM (Government e-Marketplace) and sends you the ones that match your products, services and preferred locations.</p></div>
+          </div>
+          <div class="qa">
+            <button class="qa__q">How will I receive tender alerts? <span class="qa__plus"></span></button>
+            <div class="qa__a"><p>By email, WhatsApp and inside the dashboard. You choose the channels and how often you get them.</p></div>
+          </div>
+          <div class="qa">
+            <button class="qa__q">Is there a free trial? <span class="qa__plus"></span></button>
+            <div class="qa__a"><p>Yes. Book a demo with our team and we'll set up a trial so you can see matching tenders for your business.</p></div>
+          </div>
+          <div class="qa">
+            <button class="qa__q">Which devices does Aveno PDF Editor work on? <span class="qa__plus"></span></button>
+            <div class="qa__a"><p>Aveno PDF Editor works on Windows. Contact us for details on other platforms and team licences.</p></div>
+          </div>
+          <div class="qa">
+            <button class="qa__q">Can I use both products together? <span class="qa__plus"></span></button>
+            <div class="qa__a"><p>Absolutely. Many customers use Tender Tracker to find bids and Aveno PDF Editor to prepare, sign and compress bid documents. Ask us about combo plans.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BIG CTA ============ -->
+    <section class="cta">
+      <div class="cta__marquee">
+        <div class="cta__track" id="marquee2">
+          <span>Ready to grow? ✦ Let's talk ✦ Ready to grow? ✦ Let's talk ✦&nbsp;</span>
+          <span aria-hidden="true">Ready to grow? ✦ Let's talk ✦ Ready to grow? ✦ Let's talk ✦&nbsp;</span>
+        </div>
+      </div>
+      <div class="wrap cta__inner">
+        <p>Start finding the right tenders and handling PDFs like a pro — today.</p>
+        <a href="#contact" data-scroll class="cta__btn magnetic"><span>Book a free demo</span><i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="wrap contact__wrap">
+        <div class="contact__info">
+          <span class="tag">Contact us</span>
+          <h2 class="split-words">Let's talk.</h2>
+          <p>Have a question or want a demo? Send us a message and our team will get back to you shortly.</p>
+          <ul class="cinfo">
+            <li><a href="tel:+919111483334"><span><i data-lucide="phone"></i></span><div><small>Phone</small><b>+91 91114 83334</b></div></a></li>
+            <li><a href="mailto:tendertrackersindore@gmail.com"><span><i data-lucide="mail"></i></span><div><small>Email</small><b>tendertrackersindore@gmail.com</b></div></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Indore%2C+Madhya+Pradesh+452010" target="_blank" rel="noopener"><span><i data-lucide="map-pin"></i></span><div><small>Office</small><b>Indore, Madhya Pradesh – 452010</b></div></a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <div class="form__row">
+            <label>Full name<input type="text" name="name" placeholder="Your name" required /></label>
+            <label>Phone<input type="tel" name="phone" placeholder="10-digit mobile" required /></label>
+          </div>
+          <label>Email<input type="email" name="email" placeholder="you@company.com" required /></label>
+          <div class="choice">
+            <span>Interested in</span>
+            <div class="choice__opts">
+              <label><input type="radio" name="product" value="Tender Tracker" checked /><span>Tender Tracker</span></label>
+              <label><input type="radio" name="product" value="Aveno PDF" /><span>Aveno PDF</span></label>
+              <label><input type="radio" name="product" value="Both" /><span>Both</span></label>
+            </div>
+          </div>
+          <label>Message<textarea name="message" rows="4" placeholder="Tell us about your business…"></textarea></label>
+          <button type="submit" class="btn btn--gold btn--lg btn--block magnetic"><span>Send message</span> <i data-lucide="send"></i></button>
+          <p class="form__note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img class="footer__logo" src="assets/tender-trackers-logo.jpg" alt="Tender Trackers logo" width="110" height="110" />
+          <p><b>Tender Trackers Consultancy Private Limited</b><br/>Smart software products for Indian businesses — helping you win more and work faster.</p>
+          <div class="footer__contact">
+            <a href="tel:+919111483334"><i data-lucide="phone"></i> +91 91114 83334</a>
+            <a href="mailto:tendertrackersindore@gmail.com"><i data-lucide="mail"></i> tendertrackersindore@gmail.com</a>
+            <span><i data-lucide="map-pin"></i> Indore, Madhya Pradesh – 452010</span>
+          </div>
+        </div>
+        <div><h5>Products</h5><a href="#tender-tracker" data-scroll>Tender Tracker</a><a href="#aveno" data-scroll>Aveno PDF Editor</a></div>
+        <div><h5>Company</h5><a href="#why" data-scroll>About</a><a href="#faq" data-scroll>FAQ</a><a href="#contact" data-scroll>Contact</a></div>
+        <div><h5>Legal</h5><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Refund Policy</a></div>
+      </div>
+      <div class="footer__word" id="footerWord" aria-hidden="true">Tender<span class="accent">Trackers</span></div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Tender Trackers Consultancy Private Limited. All rights reserved.</span>
+        <span class="muted">GeM is a Government of India platform. Tender Trackers is an independent service provider.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
